@@ -1,0 +1,15 @@
+import { createBrowserClient } from '@supabase/ssr'
+import { Database } from '@/types/database'
+
+/**
+ * Creates a Supabase client for use in Client Components.
+ * This is a singleton instance that will be reused across the application.
+ *
+ * @returns SupabaseClient - Configured Supabase client for browser
+ */
+export function createClient() {
+  return createBrowserClient<Database>(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+  )
+}

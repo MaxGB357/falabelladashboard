@@ -1,0 +1,14 @@
+email,metric_name,value,category
+user@example.com,Code Quality,4,Development
+user@example.com,Team Collaboration,5,Teamwork
+user@example.com,Documentation,3,Development
+user@example.com,Meeting Punctuality,4,Productivity
+user@example.com,Task Completion,5,Productivity
+user@example.com,Problem Solving,4,Development
+user@example.com,Communication Skills,5,Teamwork
+user@example.com,Initiative,4,Productivity
+test@example.com,Customer Satisfaction,5,Service
+test@example.com,Response Time,4,Service
+test@example.com,Problem Resolution,4,Service
+test@example.com,Product Knowledge,3,Service
+test@example.com,Attention to Detail,5,Quality
